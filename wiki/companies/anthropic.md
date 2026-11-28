@@ -22,6 +22,8 @@ Already has a page at concept/companies/anthropic.
 
 
 
+
+- [[ai-agents-coming-for-big-business|AI agents are coming for big business]]
 - [[nvidia-right-to-bring-back-jensen-huang-sarah-guo|Nvidia was right to bring back Jensen Huang, writes Sarah Guo]]
 - [[jensen-huang-fall-accelerationists|Jensen Huang’s fall is bad news for Silicon Valley’s accelerationists]]
 - [[anthropic-ipo-openai-competition-2026|Anthropic’s giant IPO puts the heat on OpenAI]]

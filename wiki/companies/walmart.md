@@ -17,4 +17,6 @@ Already a highly referenced major retailer — Walmart appears across multiple e
 
 ## Mentions
 
+
+- [[ai-agents-coming-for-big-business|AI agents are coming for big business]]
 - [[barbell-economy-walmart-tiffany-consumer-bifurcation|The business trend that unites Walmart and Tiffany & Co]]

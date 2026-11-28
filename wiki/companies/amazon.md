@@ -41,6 +41,8 @@ Major investor in Anthropic that discovered the jailbreak triggering government 
 
 
 
+
+- [[ai-agents-coming-for-big-business|AI agents are coming for big business]]
 - [[wave-of-personal-ai-gadgets-is-coming|A wave of personal AI gadgets is coming]]
 - [[where-are-the-killer-apps-of-ai|Where Are the "Killer Apps" of AI?]]
 - [[evolution-of-platforms-enshittification|The evolution of platforms has spelt the descent of online tools]]

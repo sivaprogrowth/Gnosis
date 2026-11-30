@@ -17,6 +17,8 @@ Frequently cited across startup strategy, mimetic desire, AI super-app, and soci
 
 ## Mentions
 
+
+- [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]
 - [[evolution-of-platforms-enshittification|The evolution of platforms has spelt the descent of online tools]]
 - [[how-universities-should-prepare-founders|How Universities Should Prepare Founders]]
 - [[how-tiktok-broke-social-media|How TikTok broke social media]]

@@ -17,4 +17,6 @@ The existing wiki already has 'agentic-ai', 'agentic-inference', 'agentic-infras
 
 ## Mentions
 
+
+- [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]
 - [[ai-agents-disruption-companies-economist-2026|AI agents will cause disruption for companies]]

@@ -24,6 +24,8 @@ Already has a page at concept/companies/anthropic.
 
 
 
+
+- [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]
 - [[people-who-will-thrive-in-the-ai-age|The People Who Will Thrive in the AI Age]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]
 - [[nvidia-right-to-bring-back-jensen-huang-sarah-guo|Nvidia was right to bring back Jensen Huang, writes Sarah Guo]]

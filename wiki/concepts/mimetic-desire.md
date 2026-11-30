@@ -17,4 +17,6 @@ The central concept of the source, grounding multiple derivative concepts (Anti-
 
 ## Mentions
 
+
+- [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]
 - [[how-to-know-what-you-really-want-mimetic-desire|How to know what you really want]]

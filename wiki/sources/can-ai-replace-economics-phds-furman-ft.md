@@ -7,7 +7,7 @@ authors:
   - John Burn-Murdoch
 published: "2026-11-26"
 source_url: "https://www.ft.com/content/e4d14f96-c223-4c80-ad93-28a8a545beb1"
-accessed: null
+accessed: "2026-11-30"
 tags:
   - ai-and-work
   - economics

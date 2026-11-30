@@ -17,4 +17,6 @@ Central subject of the source page; directly adjacent to existing pages on TikTo
 
 ## Mentions
 
+
+- [[chinese-cities-token-factories-ai-compute|Chinese cities want to become “token factories” for the world]]
 - [[how-shein-came-crashing-down|How Shein came crashing down]]

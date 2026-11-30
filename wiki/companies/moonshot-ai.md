@@ -18,5 +18,7 @@ A named Chinese AI lab central to the essay's US-China AI competition narrative.
 ## Mentions
 
 
+
+- [[chinese-cities-token-factories-ai-compute|Chinese cities want to become “token factories” for the world]]
 - [[2026-state-of-enterprise-ai-menlo-ventures|2026: The State of Enterprise AI]]
 - [[commanding-heights-ai-economics-thesis|The Commanding Heights]]

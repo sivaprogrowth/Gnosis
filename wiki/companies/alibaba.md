@@ -17,6 +17,8 @@ Major tech giant that would be naturally cited alongside existing pages on AI-na
 
 ## Mentions
 
+
+- [[chinese-cities-token-factories-ai-compute|Chinese cities want to become “token factories” for the world]]
 - [[china-generative-ai-capabilities-economist-2023|Just how good can China get at generative AI?]]
 - [[how-to-invest-in-artificial-intelligence-economist-2023|How to invest in artificial intelligence]]
 - [[commanding-heights-ai-economics-thesis|The Commanding Heights]]

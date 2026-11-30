@@ -24,6 +24,8 @@ Already has an existing wiki page (concept/companies/nvidia). Identified as the 
 
 
 
+
+- [[chinese-cities-token-factories-ai-compute|Chinese cities want to become “token factories” for the world]]
 - [[nvidia-right-to-bring-back-jensen-huang-sarah-guo|Nvidia was right to bring back Jensen Huang, writes Sarah Guo]]
 - [[bangalore-deep-tech-powerhouse-economist-2026|The world’s back office aims to become a “deep-tech” powerhouse]]
 - [[b2a-economy-how-agents-buy|Welcome to the B2A Economy: How Agents Buy]]

@@ -25,6 +25,8 @@ Already has an existing wiki page (concept/companies/openai). Central to AI mark
 
 
 
+
+- [[people-who-will-thrive-in-the-ai-age|The People Who Will Thrive in the AI Age]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]
 - [[nvidia-right-to-bring-back-jensen-huang-sarah-guo|Nvidia was right to bring back Jensen Huang, writes Sarah Guo]]
 - [[b2a-economy-how-agents-buy|Welcome to the B2A Economy: How Agents Buy]]

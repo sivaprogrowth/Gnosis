@@ -23,6 +23,8 @@ Already has a page at concept/companies/anthropic.
 
 
 
+
+- [[people-who-will-thrive-in-the-ai-age|The People Who Will Thrive in the AI Age]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]
 - [[nvidia-right-to-bring-back-jensen-huang-sarah-guo|Nvidia was right to bring back Jensen Huang, writes Sarah Guo]]
 - [[jensen-huang-fall-accelerationists|Jensen Huang’s fall is bad news for Silicon Valley’s accelerationists]]

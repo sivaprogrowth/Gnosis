@@ -27,6 +27,8 @@ Already has an existing wiki page (concept/companies/openai). Central to AI mark
 
 
 
+
+- [[can-ai-replace-economics-phds-furman-ft|Can AI replace economics PhDs?]]
 - [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]
 - [[people-who-will-thrive-in-the-ai-age|The People Who Will Thrive in the AI Age]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]

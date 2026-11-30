@@ -5,7 +5,7 @@ title: Chinese cities want to become "token factories" for the world
 published: '2026-11-26'
 source_url: >-
   https://www.economist.com/business/2026/11/26/chinese-cities-want-to-become-token-factories-for-the-world
-accessed: '2026-11-26'
+accessed: '2026-11-30'
 tags:
   - ai
   - china

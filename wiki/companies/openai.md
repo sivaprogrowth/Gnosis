@@ -28,6 +28,8 @@ Already has an existing wiki page (concept/companies/openai). Central to AI mark
 
 
 
+
+- [[how-ai-became-biggest-threat-global-finance|How AI became the biggest threat to global finance]]
 - [[can-ai-replace-economics-phds-furman-ft|Can AI replace economics PhDs?]]
 - [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]
 - [[people-who-will-thrive-in-the-ai-age|The People Who Will Thrive in the AI Age]]

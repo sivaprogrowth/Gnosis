@@ -23,6 +23,8 @@ Google already has an existing wiki page (concept/companies/google). This is a p
 
 
 
+
+- [[how-ai-became-biggest-threat-global-finance|How AI became the biggest threat to global finance]]
 - [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]
 - [[people-who-will-thrive-in-the-ai-age|The People Who Will Thrive in the AI Age]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]

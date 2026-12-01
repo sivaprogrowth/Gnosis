@@ -18,5 +18,7 @@ Named as a co-participant in the $500bn Nvidia data-centre initiative. BlackRock
 ## Mentions
 
 
+
+- [[how-ai-became-biggest-threat-global-finance|How AI became the biggest threat to global finance]]
 - [[commanding-heights-ai-economics-thesis|The Commanding Heights]]
 - [[nvidia-driving-ai-boom-economist-2026|Nvidia is driving the AI boom. Good]]

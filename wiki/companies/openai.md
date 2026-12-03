@@ -30,6 +30,8 @@ Already has an existing wiki page (concept/companies/openai). Central to AI mark
 
 
 
+
+- [[economist-marketers-rethinking-advertising-ai-age|Just a moment...]]
 - [[organizational-ai-gap|The Organizational AI Gap]]
 - [[how-ai-became-biggest-threat-global-finance|How AI became the biggest threat to global finance]]
 - [[can-ai-replace-economics-phds-furman-ft|Can AI replace economics PhDs?]]

@@ -26,6 +26,8 @@ Google already has an existing wiki page (concept/companies/google). This is a p
 
 
 
+
+- [[economist-marketers-rethinking-advertising-ai-age|Just a moment...]]
 - [[organizational-ai-gap|The Organizational AI Gap]]
 - [[google-chrome-ios-app-store-listing|Google Chrome App]]
 - [[how-ai-became-biggest-threat-global-finance|How AI became the biggest threat to global finance]]

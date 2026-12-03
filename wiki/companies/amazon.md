@@ -43,6 +43,8 @@ Major investor in Anthropic that discovered the jailbreak triggering government 
 
 
 
+
+- [[economist-marketers-rethinking-advertising-ai-age|Just a moment...]]
 - [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]
 - [[wave-of-personal-ai-gadgets-is-coming|A wave of personal AI gadgets is coming]]

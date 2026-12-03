@@ -25,6 +25,8 @@ Meta already has a wiki page (concept/companies/meta). This candidate is effecti
 
 
 
+
+- [[economist-marketers-rethinking-advertising-ai-age|Just a moment...]]
 - [[organizational-ai-gap|The Organizational AI Gap]]
 - [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]

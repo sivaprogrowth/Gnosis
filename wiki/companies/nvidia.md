@@ -25,6 +25,8 @@ Already has an existing wiki page (concept/companies/nvidia). Identified as the 
 
 
 
+
+- [[silicon-valley-founder-impunity-huang-reinstatement|Silicon Valley got just what it wanted on Jensen]]
 - [[chinese-cities-token-factories-ai-compute|Chinese cities want to become “token factories” for the world]]
 - [[nvidia-right-to-bring-back-jensen-huang-sarah-guo|Nvidia was right to bring back Jensen Huang, writes Sarah Guo]]
 - [[bangalore-deep-tech-powerhouse-economist-2026|The world’s back office aims to become a “deep-tech” powerhouse]]

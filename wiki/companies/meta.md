@@ -26,6 +26,8 @@ Meta already has a wiki page (concept/companies/meta). This candidate is effecti
 
 
 
+
+- [[silicon-valley-founder-impunity-huang-reinstatement|Silicon Valley got just what it wanted on Jensen]]
 - [[economist-marketers-rethinking-advertising-ai-age|Just a moment...]]
 - [[organizational-ai-gap|The Organizational AI Gap]]
 - [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]

@@ -19,6 +19,8 @@ Already has an existing wiki page (concept/companies/andreessen-horowitz). Quote
 
 
 
+
+- [[silicon-valley-founder-impunity-huang-reinstatement|Silicon Valley got just what it wanted on Jensen]]
 - [[b2a-economy-how-agents-buy|Welcome to the B2A Economy: How Agents Buy]]
 - [[jensen-huang-fall-accelerationists|Jensen Huang’s fall is bad news for Silicon Valley’s accelerationists]]
 - [[where-are-the-killer-apps-of-ai|Where Are the "Killer Apps" of AI?]]

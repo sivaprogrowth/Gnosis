@@ -17,4 +17,6 @@ Obsidian appears independently across multiple replies as a go-to note-taking ap
 
 ## Mentions
 
+
+- [[how-to-get-dangerously-good-with-ai-agents-isenberg|How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)]]
 - [[mac-essential-apps-producthunt-discussion|Apps you can't live without on Mac?]]

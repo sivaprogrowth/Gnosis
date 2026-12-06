@@ -27,6 +27,8 @@ Google already has an existing wiki page (concept/companies/google). This is a p
 
 
 
+
+- [[how-to-get-dangerously-good-with-ai-agents-isenberg|How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)]]
 - [[economist-marketers-rethinking-advertising-ai-age|Just a moment...]]
 - [[organizational-ai-gap|The Organizational AI Gap]]
 - [[google-chrome-ios-app-store-listing|Google Chrome App]]

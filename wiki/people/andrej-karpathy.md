@@ -17,4 +17,6 @@ Already has an existing wiki page (concept/people/andrej-karpathy) — this is a
 
 ## Mentions
 
+
+- [[how-to-get-dangerously-good-with-ai-agents-isenberg|How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)]]
 - [[internal-locus-of-control-economist-2026|The quality you should most wish for your children]]

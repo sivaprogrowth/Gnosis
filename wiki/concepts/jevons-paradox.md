@@ -17,4 +17,6 @@ A well-defined, named economic principle relevant to AI infrastructure buildout 
 
 ## Mentions
 
+
+- [[two-frontiers-of-intelligence-nadella|The Two Frontiers of Intelligence (Satya Nadella, LinkedIn)]]
 - [[commanding-heights-ai-economics-thesis|The Commanding Heights]]

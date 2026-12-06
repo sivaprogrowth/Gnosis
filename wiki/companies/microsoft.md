@@ -30,6 +30,8 @@ Already has a page at concept/companies/microsoft.
 
 
 
+
+- [[two-frontiers-of-intelligence-nadella|The Two Frontiers of Intelligence (Satya Nadella, LinkedIn)]]
 - [[how-ai-became-biggest-threat-global-finance|How AI became the biggest threat to global finance]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]
 - [[nvidia-right-to-bring-back-jensen-huang-sarah-guo|Nvidia was right to bring back Jensen Huang, writes Sarah Guo]]

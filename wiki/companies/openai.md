@@ -36,6 +36,8 @@ Already has an existing wiki page (concept/companies/openai). Central to AI mark
 
 
 
+
+- [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]
 - [[manipulating-llms-product-visibility|Manipulating Large Language Models to Increase Product Visibility]]
 - [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]
 - [[two-frontiers-of-intelligence-nadella|The Two Frontiers of Intelligence (Satya Nadella, LinkedIn)]]

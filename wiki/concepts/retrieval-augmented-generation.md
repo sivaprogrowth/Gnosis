@@ -18,5 +18,7 @@ Foundational architecture concept referenced across many AI pages in the wiki (a
 ## Mentions
 
 
+
+- [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]
 - [[manipulating-llms-product-visibility|Manipulating Large Language Models to Increase Product Visibility]]
 - [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]

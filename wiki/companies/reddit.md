@@ -20,6 +20,8 @@ Reddit is the central subject of the source and is highly likely to be cited by 
 
 
 
+
+- [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]
 - [[evolution-of-platforms-enshittification|The evolution of platforms has spelt the descent of online tools]]
 - [[overemployment-tech-workers-two-timing-employers|How to two-time your employer: a tech worker’s guide]]
 - [[ai-remixing-journalism-soup-of-language|Artificial intelligence is remixing journalism into a “soup” of language]]

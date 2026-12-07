@@ -31,6 +31,8 @@ Already has a page at concept/companies/microsoft.
 
 
 
+
+- [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]
 - [[two-frontiers-of-intelligence-nadella|The Two Frontiers of Intelligence (Satya Nadella, LinkedIn)]]
 - [[how-ai-became-biggest-threat-global-finance|How AI became the biggest threat to global finance]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]

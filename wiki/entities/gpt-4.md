@@ -17,4 +17,6 @@ Referenced across many existing source and concept pages. Distinct from GPT-5 wh
 
 ## Mentions
 
+
+- [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]
 - [[economist-ai-change-computing-culture-history|How AI could change computing, culture and the course of history]]

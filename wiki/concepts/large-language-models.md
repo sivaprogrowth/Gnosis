@@ -18,6 +18,8 @@ Central to dozens of existing pages (foundation-models, scaling-laws, stochastic
 ## Mentions
 
 
+
+- [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]
 - [[ai-is-swallowing-maths-is-economics-next|AI is swallowing maths. Is economics next?]]
 - [[economist-ai-change-computing-culture-history|How AI could change computing, culture and the course of history]]
 - [[economist-large-creative-ai-models-transform-lives-labour|Large, creative AI models will transform lives and labour markets]]

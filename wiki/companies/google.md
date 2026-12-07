@@ -30,6 +30,8 @@ Google already has an existing wiki page (concept/companies/google). This is a p
 
 
 
+
+- [[manipulating-llms-product-visibility|Manipulating Large Language Models to Increase Product Visibility]]
 - [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]
 - [[two-frontiers-of-intelligence-nadella|The Two Frontiers of Intelligence (Satya Nadella, LinkedIn)]]
 - [[how-to-get-dangerously-good-with-ai-agents-isenberg|How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)]]

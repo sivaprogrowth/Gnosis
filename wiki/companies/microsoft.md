@@ -32,6 +32,8 @@ Already has a page at concept/companies/microsoft.
 
 
 
+
+- [[manipulating-llms-product-visibility|Manipulating Large Language Models to Increase Product Visibility]]
 - [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]
 - [[two-frontiers-of-intelligence-nadella|The Two Frontiers of Intelligence (Satya Nadella, LinkedIn)]]
 - [[how-ai-became-biggest-threat-global-finance|How AI became the biggest threat to global finance]]

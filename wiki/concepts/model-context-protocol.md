@@ -17,4 +17,6 @@ A named technical protocol increasingly referenced in AI content/publishing disc
 
 ## Mentions
 
+
+- [[ai-agent-shopping-biases-agentic-ecommerce-aces|What Is Your AI Agent Buying? Evaluation, Biases, Model Dependence, & Emerging Implications for Agentic E-Commerce]]
 - [[how-gen-ai-is-disrupting-b2b-buying-decisions|How Gen AI is Disrupting B2B Buying Decisions]]

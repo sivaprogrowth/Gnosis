@@ -45,6 +45,8 @@ Major investor in Anthropic that discovered the jailbreak triggering government 
 
 
 
+
+- [[ai-agent-shopping-biases-agentic-ecommerce-aces|What Is Your AI Agent Buying? Evaluation, Biases, Model Dependence, & Emerging Implications for Agentic E-Commerce]]
 - [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]
 - [[economist-marketers-rethinking-advertising-ai-age|Just a moment...]]
 - [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]

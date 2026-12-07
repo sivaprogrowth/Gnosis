@@ -29,6 +29,8 @@ Already has a page at concept/companies/anthropic.
 
 
 
+
+- [[generative-engine-optimization-at-scale-brand-visibility|Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines]]
 - [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]
 - [[how-to-get-dangerously-good-with-ai-agents-isenberg|How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)]]
 - [[organizational-ai-gap|The Organizational AI Gap]]

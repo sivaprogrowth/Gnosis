@@ -21,6 +21,8 @@ Reddit is the central subject of the source and is highly likely to be cited by 
 
 
 
+
+- [[generative-engine-optimization-at-scale-brand-visibility|Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines]]
 - [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]
 - [[evolution-of-platforms-enshittification|The evolution of platforms has spelt the descent of online tools]]
 - [[overemployment-tech-workers-two-timing-employers|How to two-time your employer: a tech worker’s guide]]

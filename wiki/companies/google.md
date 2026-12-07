@@ -32,6 +32,8 @@ Google already has an existing wiki page (concept/companies/google). This is a p
 
 
 
+
+- [[generative-engine-optimization-at-scale-brand-visibility|Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines]]
 - [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]
 - [[manipulating-llms-product-visibility|Manipulating Large Language Models to Increase Product Visibility]]
 - [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]

@@ -17,4 +17,6 @@ Claude already has a dedicated wiki page (entity/entities/claude). This is a dir
 
 ## Mentions
 
+
+- [[ghanemzadeh-anthropic-fde-ideas-to-ai-agents|Nasser Ghanemzadeh (@ghanemzadeh) on X]]
 - [[could-ais-become-conscious-economist-2026|Could AIs become conscious?]]

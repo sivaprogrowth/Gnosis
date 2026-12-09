@@ -18,5 +18,7 @@ The existing wiki already has 'agentic-ai', 'agentic-inference', 'agentic-infras
 ## Mentions
 
 
+
+- [[ghanemzadeh-anthropic-fde-ideas-to-ai-agents|Nasser Ghanemzadeh (@ghanemzadeh) on X]]
 - [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]
 - [[ai-agents-disruption-companies-economist-2026|AI agents will cause disruption for companies]]

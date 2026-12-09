@@ -17,4 +17,6 @@ Already has a wiki page (concept/concepts/forward-deployed-engineer). Confirmed 
 
 ## Mentions
 
+
+- [[ghanemzadeh-anthropic-fde-ideas-to-ai-agents|Nasser Ghanemzadeh (@ghanemzadeh) on X]]
 - [[ai-adoption-coding-vs-other-industries|Will anybody use AI as much as coders do?]]

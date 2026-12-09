@@ -32,6 +32,8 @@ Already has a page at concept/companies/anthropic.
 
 
 
+
+- [[ghanemzadeh-anthropic-fde-ideas-to-ai-agents|Nasser Ghanemzadeh (@ghanemzadeh) on X]]
 - [[building-persistent-agents|Building Persistent Agents]]
 - [[ai-agent-shopping-biases-agentic-ecommerce-aces|What Is Your AI Agent Buying? Evaluation, Biases, Model Dependence, & Emerging Implications for Agentic E-Commerce]]
 - [[generative-engine-optimization-at-scale-brand-visibility|Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines]]

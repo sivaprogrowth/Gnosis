@@ -22,6 +22,8 @@ Already has an existing wiki page (entity/entities/deepseek). Confirmed promote.
 
 
 
+
+- [[building-persistent-agents|Building Persistent Agents]]
 - [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]
 - [[nvidia-right-to-bring-back-jensen-huang-sarah-guo|Nvidia was right to bring back Jensen Huang, writes Sarah Guo]]
 - [[bangalore-deep-tech-powerhouse-economist-2026|The world’s back office aims to become a “deep-tech” powerhouse]]

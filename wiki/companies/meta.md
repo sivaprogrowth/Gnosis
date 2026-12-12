@@ -28,6 +28,8 @@ Meta already has a wiki page (concept/companies/meta). This candidate is effecti
 
 
 
+
+- [[the-regret-economy|The Regret Economy]]
 - [[building-persistent-agents|Building Persistent Agents]]
 - [[silicon-valley-founder-impunity-huang-reinstatement|Silicon Valley got just what it wanted on Jensen]]
 - [[economist-marketers-rethinking-advertising-ai-age|Just a moment...]]

@@ -34,6 +34,8 @@ Google already has an existing wiki page (concept/companies/google). This is a p
 
 
 
+
+- [[google-maps-directions-estaa-sweets-bengaluru|Google Maps]]
 - [[ai-agent-shopping-biases-agentic-ecommerce-aces|What Is Your AI Agent Buying? Evaluation, Biases, Model Dependence, & Emerging Implications for Agentic E-Commerce]]
 - [[generative-engine-optimization-at-scale-brand-visibility|Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines]]
 - [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]

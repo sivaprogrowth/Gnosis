@@ -33,6 +33,8 @@ Already has a page at concept/companies/anthropic.
 
 
 
+
+- [[anthropic-fde-agent-idea-to-production-playbook|How Anthropic's engineers turn ideas into AI agents]]
 - [[ghanemzadeh-anthropic-fde-ideas-to-ai-agents|Nasser Ghanemzadeh (@ghanemzadeh) on X]]
 - [[building-persistent-agents|Building Persistent Agents]]
 - [[ai-agent-shopping-biases-agentic-ecommerce-aces|What Is Your AI Agent Buying? Evaluation, Biases, Model Dependence, & Emerging Implications for Agentic E-Commerce]]

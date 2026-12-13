@@ -5,7 +5,7 @@ title: Is AI to blame for the graduate recession?
 published: '2026-12-03'
 source_url: >-
   https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession
-accessed: '2026-12-03'
+accessed: '2026-12-13'
 tags:
   - labour-market
   - ai-employment

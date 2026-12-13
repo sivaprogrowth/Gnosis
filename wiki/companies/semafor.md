@@ -17,4 +17,6 @@ Named news startup with a distinctive editorial stance on AI (saving journalism 
 
 ## Mentions
 
+
+- [[can-rudderless-substack-thrive-ai-era|Can a rudderless Substack thrive in the AI era?]]
 - [[ai-remixing-journalism-soup-of-language|Artificial intelligence is remixing journalism into a “soup” of language]]

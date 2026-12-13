@@ -17,4 +17,6 @@ Referenced in the GEO paper as a broader structural problem (AI search bypassing
 
 ## Mentions
 
+
+- [[can-rudderless-substack-thrive-ai-era|Can a rudderless Substack thrive in the AI era?]]
 - [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]

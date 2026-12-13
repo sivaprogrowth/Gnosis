@@ -33,6 +33,8 @@ Already has a page at concept/companies/microsoft.
 
 
 
+
+- [[what-does-it-mean-to-write-like-a-human-olang|What Does It Actually Mean to Write ‘Like a Human’?]]
 - [[manipulating-llms-product-visibility|Manipulating Large Language Models to Increase Product Visibility]]
 - [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]
 - [[two-frontiers-of-intelligence-nadella|The Two Frontiers of Intelligence (Satya Nadella, LinkedIn)]]

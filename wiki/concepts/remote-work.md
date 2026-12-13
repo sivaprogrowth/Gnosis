@@ -17,4 +17,6 @@ remote-work already has an existing page (concept/concepts/remote-work). This so
 
 ## Mentions
 
+
+- [[is-ai-to-blame-for-the-graduate-recession|Is AI to blame for the graduate recession?]]
 - [[simon-kuper-wework-remote-work-experiment|After 25 years working alone, I tried WeWork. Nothing could tempt me back | Financial Times]]

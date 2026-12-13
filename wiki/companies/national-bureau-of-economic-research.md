@@ -17,4 +17,6 @@ Authoritative institution with a specific, dateable finding (25% AI-assisted pap
 
 ## Mentions
 
+
+- [[is-ai-to-blame-for-the-graduate-recession|Is AI to blame for the graduate recession?]]
 - [[ai-is-swallowing-maths-is-economics-next|AI is swallowing maths. Is economics next?]]

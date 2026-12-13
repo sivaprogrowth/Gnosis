@@ -26,5 +26,7 @@ The London School of Economics and Political Science — UK social sciences univ
 ## Mentions
 
 
+
+- [[is-ai-to-blame-for-the-graduate-recession|Is AI to blame for the graduate recession?]]
 - [[search-for-consciousness-inside-llms|The search for consciousness inside AI]]
 - [[british-white-collar-apprenticeships-skipping-college|British Kids Are Skipping Top Colleges for White-Collar Apprenticeships]]

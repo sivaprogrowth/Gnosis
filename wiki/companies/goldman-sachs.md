@@ -21,6 +21,8 @@ Already has an existing wiki page (concept/companies/goldman-sachs). Cited for A
 
 
 
+
+- [[is-ai-to-blame-for-the-graduate-recession|Is AI to blame for the graduate recession?]]
 - [[how-ai-became-biggest-threat-global-finance|How AI became the biggest threat to global finance]]
 - [[anthropic-ipo-openai-competition-2026|Anthropic’s giant IPO puts the heat on OpenAI]]
 - [[barbell-economy-walmart-tiffany-consumer-bifurcation|The business trend that unites Walmart and Tiffany & Co]]

@@ -5,7 +5,7 @@ title: Can a rudderless Substack thrive in the AI era?
 published: '2026-12-08'
 source_url: >-
   https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era
-accessed: '2026-12-08'
+accessed: '2026-12-13'
 tags:
   - substack
   - media

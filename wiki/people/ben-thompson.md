@@ -17,4 +17,6 @@ Ben Thompson is a well-known tech analyst (Stratechery) whose Aggregation Theory
 
 ## Mentions
 
+
+- [[stratechery-x-post-2132442759411990590|Stratechery (@stratechery) on X]]
 - [[winners-losers-ai-era-ben-thompson|Winners & Losers of the AI Era]]

@@ -9,7 +9,7 @@ authors:
   - Sudheendra Chilappagari
 published: "2026-12-14"
 source_url: "https://www.battery.com/wp-content/uploads/2026/12/2026-State-of-AI-Report_Battery-Ventures.pdf"
-accessed: "2026-12-14"
+accessed: "2026-12-16"
 tags:
   - ai
   - venture-capital

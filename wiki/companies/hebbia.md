@@ -17,4 +17,6 @@ Named AI intelligence platform with concrete data (lighthouse customers KKR, Bla
 
 ## Mentions
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[lighthouse-or-landgrab-ai-sales-strategy|Lighthouse or Landgrab? How to Pick Your AI Sales Strategy]]

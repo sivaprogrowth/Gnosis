@@ -21,6 +21,8 @@ Perplexity already has an existing wiki page (entity/entities/perplexity), so th
 
 
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[economist-marketers-rethinking-advertising-ai-age|Just a moment...]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]
 - [[b2a-economy-how-agents-buy|Welcome to the B2A Economy: How Agents Buy]]

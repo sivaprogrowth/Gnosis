@@ -17,4 +17,6 @@ Already has a page at concept/companies/coreweave. Central to AI infrastructure 
 
 ## Mentions
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[who-owns-the-generative-ai-platform|Who Owns the Generative AI Platform?]]

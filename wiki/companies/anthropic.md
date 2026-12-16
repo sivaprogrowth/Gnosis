@@ -34,6 +34,8 @@ Already has a page at concept/companies/anthropic.
 
 
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[anthropic-fde-agent-idea-to-production-playbook|How Anthropic's engineers turn ideas into AI agents]]
 - [[ghanemzadeh-anthropic-fde-ideas-to-ai-agents|Nasser Ghanemzadeh (@ghanemzadeh) on X]]
 - [[building-persistent-agents|Building Persistent Agents]]

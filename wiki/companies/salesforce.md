@@ -33,6 +33,8 @@ Major incumbent referenced in the context of SaaS disruption, Agentforce (which 
 
 
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[generative-engine-optimization-at-scale-brand-visibility|Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]
 - [[ai-agents-disruption-companies-economist-2026|AI agents will cause disruption for companies]]

@@ -17,4 +17,6 @@ Ambient scribe AI tool in the $3.7B healthcare AI market. With existing pages on
 
 ## Mentions
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[2026-state-of-enterprise-ai-menlo-ventures|2026: The State of Enterprise AI]]

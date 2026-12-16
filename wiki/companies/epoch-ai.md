@@ -17,4 +17,6 @@ A real, named research organization that is the primary empirical source for key
 
 ## Mentions
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[commanding-heights-ai-economics-thesis|The Commanding Heights]]

@@ -34,6 +34,8 @@ Already has a page at concept/companies/microsoft.
 
 
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[what-does-it-mean-to-write-like-a-human-olang|What Does It Actually Mean to Write ‘Like a Human’?]]
 - [[manipulating-llms-product-visibility|Manipulating Large Language Models to Increase Product Visibility]]
 - [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]

@@ -29,6 +29,8 @@ Meta already has a wiki page (concept/companies/meta). This candidate is effecti
 
 
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[the-regret-economy|The Regret Economy]]
 - [[building-persistent-agents|Building Persistent Agents]]
 - [[silicon-valley-founder-impunity-huang-reinstatement|Silicon Valley got just what it wanted on Jensen]]

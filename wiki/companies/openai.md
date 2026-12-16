@@ -42,6 +42,8 @@ Already has an existing wiki page (concept/companies/openai). Central to AI mark
 
 
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[what-does-it-mean-to-write-like-a-human-olang|What Does It Actually Mean to Write ‘Like a Human’?]]
 - [[can-rudderless-substack-thrive-ai-era|Can a rudderless Substack thrive in the AI era?]]
 - [[building-persistent-agents|Building Persistent Agents]]

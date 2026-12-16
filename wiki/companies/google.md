@@ -36,6 +36,8 @@ Google already has an existing wiki page (concept/companies/google). This is a p
 
 
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[can-rudderless-substack-thrive-ai-era|Can a rudderless Substack thrive in the AI era?]]
 - [[google-maps-directions-estaa-sweets-bengaluru|Google Maps]]
 - [[ai-agent-shopping-biases-agentic-ecommerce-aces|What Is Your AI Agent Buying? Evaluation, Biases, Model Dependence, & Emerging Implications for Agentic E-Commerce]]

@@ -20,6 +20,8 @@ Multiple existing pages reference Hype Cycle and related forecasting concepts (c
 
 
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[beyond-answer-engine-ai-era-b2b-marketing-tensions|Beyond the Answer Engine: The AI-Era Tensions Reshaping B2B Marketing]]
 - [[technology-skills-every-employee-should-have|The Technology Skills Every Employee Should Have Today]]
 - [[marketing-operations-ai-governance|The Emerging Role of Marketing Operations in AI Governance]]

@@ -17,4 +17,6 @@ Major AI infrastructure company similar to others already in the wiki (companies
 
 ## Mentions
 
+
+- [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[building-persistent-agents|Building Persistent Agents]]

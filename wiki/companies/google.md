@@ -37,6 +37,8 @@ Google already has an existing wiki page (concept/companies/google). This is a p
 
 
 
+
+- [[2027-playbook-marketing-to-agents-web-4|The 2027 Playbook for Marketing to Agents: How to be ridiculously early to Web 4.0 ]]
 - [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[can-rudderless-substack-thrive-ai-era|Can a rudderless Substack thrive in the AI era?]]
 - [[google-maps-directions-estaa-sweets-bengaluru|Google Maps]]

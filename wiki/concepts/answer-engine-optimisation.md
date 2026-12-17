@@ -17,4 +17,6 @@ Multiple existing pages touch adjacent territory: concept/concepts/generative-en
 
 ## Mentions
 
+
+- [[2027-playbook-marketing-to-agents-web-4|The 2027 Playbook for Marketing to Agents: How to be ridiculously early to Web 4.0 ]]
 - [[ramp-aeo-experiment-ai-hidden-offer|Ramp, a $60B company, hid a secret offer on its...]]

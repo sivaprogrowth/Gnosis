@@ -22,6 +22,8 @@ Perplexity already has an existing wiki page (entity/entities/perplexity), so th
 
 
 
+
+- [[2027-playbook-marketing-to-agents-web-4|The 2027 Playbook for Marketing to Agents: How to be ridiculously early to Web 4.0 ]]
 - [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[economist-marketers-rethinking-advertising-ai-age|Just a moment...]]
 - [[ai-agents-coming-for-big-business|AI agents are coming for big business]]

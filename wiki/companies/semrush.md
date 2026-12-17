@@ -46,5 +46,7 @@ These are exactly the differentiation levers for [[ai-overview-tool]].
 ## Mentions
 
 
+
+- [[2027-playbook-marketing-to-agents-web-4|The 2027 Playbook for Marketing to Agents: How to be ridiculously early to Web 4.0 ]]
 - [[digital-2022-india|Digital 2022: India]]
 - [[ai-changing-how-customers-choose-your-business|AI Is Changing How Customers Choose Your Business]]

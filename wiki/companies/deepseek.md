@@ -24,6 +24,8 @@ Already has an existing wiki page (entity/entities/deepseek). Confirmed promote.
 
 
 
+
+- [[elad-gil-ai-10x-acceleration-2027|AI 10X acceleration in 2027 ]]
 - [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[building-persistent-agents|Building Persistent Agents]]
 - [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]

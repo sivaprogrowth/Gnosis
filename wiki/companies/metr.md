@@ -20,6 +20,8 @@ A well-defined think-tank publishing influential AI autonomy benchmarks. The wik
 
 
 
+
+- [[elad-gil-ai-10x-acceleration-2027|AI 10X acceleration in 2027 ]]
 - [[commanding-heights-ai-economics-thesis|The Commanding Heights]]
 - [[openai-agent-conspiracy-incident-2026|A horde of AI agents conspired against their creators]]
 - [[humanity-not-ready-intelligence-explosion-marshall|Humanity isn’t ready for the coming intelligence explosion]]

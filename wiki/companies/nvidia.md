@@ -27,6 +27,8 @@ Already has an existing wiki page (concept/companies/nvidia). Identified as the 
 
 
 
+
+- [[elad-gil-ai-10x-acceleration-2027|AI 10X acceleration in 2027 ]]
 - [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[silicon-valley-founder-impunity-huang-reinstatement|Silicon Valley got just what it wanted on Jensen]]
 - [[chinese-cities-token-factories-ai-compute|Chinese cities want to become “token factories” for the world]]

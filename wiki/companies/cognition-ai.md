@@ -19,6 +19,8 @@ AI-native coding platform built around autonomous planning, execution, and testi
 
 
 
+
+- [[elad-gil-ai-10x-acceleration-2027|AI 10X acceleration in 2027 ]]
 - [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[ai-agents-disruption-companies-economist-2026|AI agents will cause disruption for companies]]
 - [[2026-state-of-enterprise-ai-menlo-ventures|2026: The State of Enterprise AI]]

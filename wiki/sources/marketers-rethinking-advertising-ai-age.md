@@ -5,7 +5,7 @@ title: Marketers are rethinking advertising for the AI age
 published: '2026-12-03'
 source_url: >-
   https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age
-accessed: '2026-12-03'
+accessed: '2026-12-21'
 tags:
   - advertising
   - ai

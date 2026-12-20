@@ -17,4 +17,6 @@ The wiki already tracks 'agentic-ai', 'agentic-infrastructure', 'agentic-workflo
 
 ## Mentions
 
+
+- [[patterns-for-building-persistent-agents|Patterns for building persistent agents]]
 - [[ai-agents-disruption-companies-economist-2026|AI agents will cause disruption for companies]]

@@ -17,4 +17,6 @@ Distinct from prompt engineering — specifically about assembling the right inf
 
 ## Mentions
 
+
+- [[patterns-for-building-persistent-agents|Patterns for building persistent agents]]
 - [[building-persistent-agents|Building Persistent Agents]]

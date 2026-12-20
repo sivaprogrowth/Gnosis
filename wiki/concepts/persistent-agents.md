@@ -17,4 +17,6 @@ Central architectural concept extending beyond this source: the wiki already has
 
 ## Mentions
 
+
+- [[patterns-for-building-persistent-agents|Patterns for building persistent agents]]
 - [[building-persistent-agents|Building Persistent Agents]]

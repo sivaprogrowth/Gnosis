@@ -5,7 +5,7 @@ title: AI is disrupting the art of campaigning
 published: '2026-11-01'
 source_url: >-
   https://www.economist.com/united-states/2026/11/01/ai-is-disrupting-the-art-of-campaigning
-accessed: '2026-11-01'
+accessed: '2026-12-21'
 tags:
   - ai
   - political-campaigns

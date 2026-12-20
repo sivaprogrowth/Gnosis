@@ -18,5 +18,7 @@ Distinct from the broader 'agentic-ai' and 'ai-shopping-agents' concepts already
 ## Mentions
 
 
+
+- [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]
 - [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]
 - [[b2a-economy-how-agents-buy|Welcome to the B2A Economy: How Agents Buy]]

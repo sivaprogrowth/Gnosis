@@ -18,5 +18,7 @@ Referenced in the GEO paper as a broader structural problem (AI search bypassing
 ## Mentions
 
 
+
+- [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]
 - [[can-rudderless-substack-thrive-ai-era|Can a rudderless Substack thrive in the AI era?]]
 - [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]

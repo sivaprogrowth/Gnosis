@@ -1,0 +1,20 @@
+---
+type: company
+title: "Profound"
+tags: [ingested]
+sources: ["marketers-rethinking-advertising-ai-age"]
+---
+
+# Profound
+
+_Stub page created automatically during ingest of [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]._
+
+A named startup in the emerging GEO/AI-brand-perception space, engaged by Estée Lauder to manage AI model perception. The wiki tracks similar niche AI-tool companies and has existing pages on GEO, LLM ranking manipulation, and AI visibility — all of which would naturally cite this tool.
+
+## Why this earned its own page
+
+A named startup in the emerging GEO/AI-brand-perception space, engaged by Estée Lauder to manage AI model perception. The wiki tracks similar niche AI-tool companies and has existing pages on GEO, LLM ranking manipulation, and AI visibility — all of which would naturally cite this tool.
+
+## Mentions
+
+- [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]

@@ -17,4 +17,6 @@ Already has an existing wiki page (concepts/generative-engine-optimisation). Thi
 
 ## Mentions
 
+
+- [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]
 - [[beyond-answer-engine-ai-era-b2b-marketing-tensions|Beyond the Answer Engine: The AI-Era Tensions Reshaping B2B Marketing]]

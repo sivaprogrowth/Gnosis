@@ -47,6 +47,8 @@ Major investor in Anthropic that discovered the jailbreak triggering government 
 
 
 
+
+- [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]
 - [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[ai-agent-shopping-biases-agentic-ecommerce-aces|What Is Your AI Agent Buying? Evaluation, Biases, Model Dependence, & Emerging Implications for Agentic E-Commerce]]
 - [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]

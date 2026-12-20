@@ -17,4 +17,6 @@ Referenced in AI-remixing-journalism, AI-editorial-policy, AI-political-bias, au
 
 ## Mentions
 
+
+- [[ai-disrupting-political-campaigning|AI is disrupting the art of campaigning]]
 - [[economist-ai-change-computing-culture-history|How AI could change computing, culture and the course of history]]

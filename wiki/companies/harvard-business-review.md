@@ -26,6 +26,8 @@ HBR is a major publisher of management frameworks the wiki clearly tracks (e.g.,
 
 
 
+
+- [[is-your-sales-team-built-for-the-ai-era|Is Your Sales Team Built for the AI Era?]]
 - [[are-former-startup-founders-less-hireable|Are Former Startup Founders Less Hireable?]]
 - [[how-to-recruit-with-softer-skills-in-mind|How to recruit with softer skills in mind]]
 - [[why-get-mba-when-you-can-watch-sports-documentary|Why get an MBA when you can watch a sports documentary?]]

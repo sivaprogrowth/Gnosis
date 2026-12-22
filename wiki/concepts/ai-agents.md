@@ -20,6 +20,8 @@ The existing wiki already has 'agentic-ai', 'agentic-inference', 'agentic-infras
 
 
 
+
+- [[is-your-sales-team-built-for-the-ai-era|Is Your Sales Team Built for the AI Era?]]
 - [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]
 - [[ghanemzadeh-anthropic-fde-ideas-to-ai-agents|Nasser Ghanemzadeh (@ghanemzadeh) on X]]
 - [[agentic-commerce-and-cart-construction|Agentic Commerce and Cart Construction]]

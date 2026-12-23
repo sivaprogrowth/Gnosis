@@ -20,6 +20,8 @@ A named startup in the emerging GEO/AI-brand-perception space, engaged by Estée
 
 
 
+
+- [[how-people-use-muse-profound-2026|How people use Muse (Profound, Dec 2026)]]
 - [[profound-new-year-fitness-ai-prompts-2026|New year, new me: How people use AI to prioritize fitness in their busy lives (Profound, Dec 2026)]]
 - [[12-questions-of-christmas-profound-ai-gift-shopping|The 12 questions of Christmas: How shoppers use AI to choose, buy, and send the right gift (Profound, Dec 2026)]]
 - [[b2a-marketing-manifesto-profound|B2A marketing: A manifesto for CMOs (Profound, Dec 2026)]]

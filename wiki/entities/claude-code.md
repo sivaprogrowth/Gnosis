@@ -17,4 +17,6 @@ Already has a page at entity/entities/claude-code. Specifically characterised in
 
 ## Mentions
 
+
+- [[how-claude-code-recommends-developer-tools|How Claude Code recommends developer tools (Profound, Dec 2026)]]
 - [[where-are-the-killer-apps-of-ai|Where Are the "Killer Apps" of AI?]]

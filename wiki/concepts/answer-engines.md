@@ -17,4 +17,6 @@ A named framing concept (chat-based AI search delivering direct answers vs. link
 
 ## Mentions
 
+
+- [[how-claude-code-recommends-developer-tools|How Claude Code recommends developer tools (Profound, Dec 2026)]]
 - [[ai-boom-google-microsoft-power-concentration|The AI Boom That Could Make Google and Microsoft Even More Powerful]]

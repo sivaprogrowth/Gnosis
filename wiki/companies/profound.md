@@ -18,5 +18,7 @@ A named startup in the emerging GEO/AI-brand-perception space, engaged by Estée
 ## Mentions
 
 
+
+- [[12-questions-of-christmas-profound-ai-gift-shopping|The 12 questions of Christmas: How shoppers use AI to choose, buy, and send the right gift (Profound, Dec 2026)]]
 - [[b2a-marketing-manifesto-profound|B2A marketing: A manifesto for CMOs (Profound, Dec 2026)]]
 - [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]

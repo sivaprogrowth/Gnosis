@@ -38,6 +38,8 @@ Already has a page at concept/companies/anthropic.
 
 
 
+
+- [[battery-ventures-2026-state-of-ai-report|AI’s next frontier: The $40 trillion knowledge-work economy]]
 - [[patterns-for-building-persistent-agents|Patterns for building persistent agents]]
 - [[elad-gil-ai-10x-acceleration-2027|AI 10X acceleration in 2027 ]]
 - [[2027-playbook-marketing-to-agents-web-4|The 2027 Playbook for Marketing to Agents: How to be ridiculously early to Web 4.0 ]]

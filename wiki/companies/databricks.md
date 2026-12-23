@@ -17,4 +17,6 @@ One of three companies absorbing 43% of all 2026 U.S. venture dollars alongside 
 
 ## Mentions
 
+
+- [[battery-ventures-2026-state-of-ai-report|AI’s next frontier: The $40 trillion knowledge-work economy]]
 - [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]

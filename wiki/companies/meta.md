@@ -33,6 +33,8 @@ Meta already has a wiki page (concept/companies/meta). This candidate is effecti
 
 
 
+
+- [[b2a-marketing-manifesto-profound|B2A marketing: A manifesto for CMOs (Profound, Dec 2026)]]
 - [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]
 - [[elad-gil-ai-10x-acceleration-2027|AI 10X acceleration in 2027 ]]
 - [[2027-playbook-marketing-to-agents-web-4|The 2027 Playbook for Marketing to Agents: How to be ridiculously early to Web 4.0 ]]

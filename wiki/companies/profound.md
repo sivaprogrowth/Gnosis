@@ -17,4 +17,6 @@ A named startup in the emerging GEO/AI-brand-perception space, engaged by Estée
 
 ## Mentions
 
+
+- [[b2a-marketing-manifesto-profound|B2A marketing: A manifesto for CMOs (Profound, Dec 2026)]]
 - [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]

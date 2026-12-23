@@ -39,6 +39,8 @@ Already has a page at concept/companies/anthropic.
 
 
 
+
+- [[b2a-marketing-manifesto-profound|B2A marketing: A manifesto for CMOs (Profound, Dec 2026)]]
 - [[battery-ventures-2026-state-of-ai-report|AI’s next frontier: The $40 trillion knowledge-work economy]]
 - [[patterns-for-building-persistent-agents|Patterns for building persistent agents]]
 - [[elad-gil-ai-10x-acceleration-2027|AI 10X acceleration in 2027 ]]

@@ -17,4 +17,6 @@ Distinct from the existing 'agentic-ai' and 'horizontal-ai-agents' concepts. Mul
 
 ## Mentions
 
+
+- [[b2a-marketing-manifesto-profound|B2A marketing: A manifesto for CMOs (Profound, Dec 2026)]]
 - [[wave-of-personal-ai-gadgets-is-coming|A wave of personal AI gadgets is coming]]

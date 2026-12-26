@@ -25,6 +25,8 @@ McKinsey is the authoring organisation of this source and is referenced across m
 
 
 
+
+- [[billable-hour-days-are-numbered|The billable hour’s days are numbered]]
 - [[ai-agents-disruption-companies-economist-2026|AI agents will cause disruption for companies]]
 - [[next-wave-remote-work-offshoring-jobs-overseas|Next Wave of Remote Work Is About Outsourcing Jobs Overseas]]
 - [[job-safety-from-ai-economist-2023|Your job is (probably) safe from artificial intelligence]]

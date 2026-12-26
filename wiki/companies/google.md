@@ -41,6 +41,8 @@ Google already has an existing wiki page (concept/companies/google). This is a p
 
 
 
+
+- [[billable-hour-days-are-numbered|The billable hour’s days are numbered]]
 - [[battery-ventures-2026-state-of-ai-report|AI’s next frontier: The $40 trillion knowledge-work economy]]
 - [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]
 - [[elad-gil-ai-10x-acceleration-2027|AI 10X acceleration in 2027 ]]

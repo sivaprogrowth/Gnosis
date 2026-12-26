@@ -19,6 +19,8 @@ Already has a wiki page (concept/companies/harvey). Confirmed existing page.
 
 
 
+
+- [[billable-hour-days-are-numbered|The billable hour’s days are numbered]]
 - [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[2026-state-of-enterprise-ai-menlo-ventures|2026: The State of Enterprise AI]]
 - [[ai-adoption-coding-vs-other-industries|Will anybody use AI as much as coders do?]]

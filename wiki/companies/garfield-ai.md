@@ -17,4 +17,6 @@ A named, novel legal-tech company with a distinctive 'regulator-approved AI-powe
 
 ## Mentions
 
+
+- [[billable-hour-days-are-numbered|The billable hour’s days are numbered]]
 - [[rise-of-vibe-lawyering|The rise of vibe lawyering]]

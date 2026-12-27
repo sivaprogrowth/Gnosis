@@ -95,6 +95,8 @@ GEO is the emerging service category both sources argue for. Directly relevant t
 
 
 
+
+- [[mckinsey-campaigns-to-continuous-growth-ai-marketing-2026|from-campaigns-to-continuous-growth-ai-capabilities-shaping-marketing-june-2026.pdf]]
 - [[ai-agent-shopping-biases-agentic-ecommerce-aces|What Is Your AI Agent Buying? Evaluation, Biases, Model Dependence, & Emerging Implications for Agentic E-Commerce]]
 - [[e-geo-generative-engine-optimization-ecommerce|E-GEO: A Testbed for Generative Engine Optimization in E-Commerce]]
 - [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]

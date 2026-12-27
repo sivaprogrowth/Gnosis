@@ -24,6 +24,8 @@ Perplexity already has an existing wiki page (entity/entities/perplexity), so th
 
 
 
+
+- [[mckinsey-campaigns-to-continuous-growth-ai-marketing-2026|from-campaigns-to-continuous-growth-ai-capabilities-shaping-marketing-june-2026.pdf]]
 - [[elad-gil-ai-10x-acceleration-2027|AI 10X acceleration in 2027 ]]
 - [[2027-playbook-marketing-to-agents-web-4|The 2027 Playbook for Marketing to Agents: How to be ridiculously early to Web 4.0 ]]
 - [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]

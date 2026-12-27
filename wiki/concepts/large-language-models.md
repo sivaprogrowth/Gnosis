@@ -19,6 +19,8 @@ Central to dozens of existing pages (foundation-models, scaling-laws, stochastic
 
 
 
+
+- [[mckinsey-campaigns-to-continuous-growth-ai-marketing-2026|from-campaigns-to-continuous-growth-ai-capabilities-shaping-marketing-june-2026.pdf]]
 - [[geo-generative-engine-optimization-aggarwal-2024|GEO: Generative Engine Optimization]]
 - [[ai-is-swallowing-maths-is-economics-next|AI is swallowing maths. Is economics next?]]
 - [[economist-ai-change-computing-culture-history|How AI could change computing, culture and the course of history]]

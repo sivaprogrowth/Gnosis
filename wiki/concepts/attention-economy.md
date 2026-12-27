@@ -17,4 +17,6 @@ A foundational named framework for the broader context of AI advertising, digita
 
 ## Mentions
 
+
+- [[mckinsey-campaigns-to-continuous-growth-ai-marketing-2026|from-campaigns-to-continuous-growth-ai-capabilities-shaping-marketing-june-2026.pdf]]
 - [[the-regret-economy|The Regret Economy]]

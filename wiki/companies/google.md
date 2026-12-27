@@ -42,6 +42,8 @@ Google already has an existing wiki page (concept/companies/google). This is a p
 
 
 
+
+- [[mckinsey-campaigns-to-continuous-growth-ai-marketing-2026|from-campaigns-to-continuous-growth-ai-capabilities-shaping-marketing-june-2026.pdf]]
 - [[billable-hour-days-are-numbered|The billable hour’s days are numbered]]
 - [[battery-ventures-2026-state-of-ai-report|AI’s next frontier: The $40 trillion knowledge-work economy]]
 - [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]

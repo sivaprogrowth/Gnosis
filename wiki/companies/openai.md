@@ -50,6 +50,8 @@ Already has an existing wiki page (concept/companies/openai). Central to AI mark
 
 
 
+
+- [[10-signs-posts-sound-like-ai-sgarbini|10 Signs Your Posts Sound Like AI (and How to Fix Each One)]]
 - [[mckinsey-campaigns-to-continuous-growth-ai-marketing-2026|from-campaigns-to-continuous-growth-ai-capabilities-shaping-marketing-june-2026.pdf]]
 - [[billable-hour-days-are-numbered|The billable hour’s days are numbered]]
 - [[how-people-use-muse-profound-2026|How people use Muse (Profound, Dec 2026)]]

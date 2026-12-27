@@ -17,4 +17,6 @@ Multiple existing pages touch adjacent topics (AI slop, AI hallucination, AI pol
 
 ## Mentions
 
+
+- [[10-signs-posts-sound-like-ai-sgarbini|10 Signs Your Posts Sound Like AI (and How to Fix Each One)]]
 - [[what-does-it-mean-to-write-like-a-human-olang|What Does It Actually Mean to Write ‘Like a Human’?]]

@@ -17,4 +17,6 @@ Workforce analytics firm that co-produced a key study (with Ramp) central to the
 
 ## Mentions
 
+
+- [[ai-recruiters-adversarial-hiring-signal-erosion|AI is making recruiters return to old talent-hunting ways]]
 - [[is-ai-to-blame-for-the-graduate-recession|Is AI to blame for the graduate recession?]]

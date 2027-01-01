@@ -198,3 +198,5 @@ Parse last 5 entries: `grep "^## \[" log.md | tail -5`.
 ## [2026-11-15 03:31] query | weekly synthesis brief — 32 highlights, 1 sources (automated)
 
 ## [2026-11-22 03:31] query | weekly synthesis brief — 14 highlights, 1 sources (automated)
+
+## [2027-01-01 04:01] query | reading-pattern mirror — 2026-Q4 — 3 sources, 69 highlights (automated)

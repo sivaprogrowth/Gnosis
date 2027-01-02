@@ -23,6 +23,8 @@ Already has an existing wiki page (concept/companies/goldman-sachs). Cited for A
 
 
 
+
+- [[ai-productivity-canaries-economist-2026|AI doesn't seem to have lifted productivity]]
 - [[battery-ventures-state-of-ai-2026|The State of AI 2026 (Battery Ventures)]]
 - [[is-ai-to-blame-for-the-graduate-recession|Is AI to blame for the graduate recession?]]
 - [[how-ai-became-biggest-threat-global-finance|How AI became the biggest threat to global finance]]

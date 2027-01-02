@@ -17,4 +17,6 @@ A named US government institution that would be cited by the Jason Furman page, 
 
 ## Mentions
 
+
+- [[ai-productivity-canaries-economist-2026|AI doesn't seem to have lifted productivity]]
 - [[can-ai-replace-economics-phds-furman-ft|Can AI replace economics PhDs?]]

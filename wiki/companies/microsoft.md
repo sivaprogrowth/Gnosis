@@ -38,6 +38,8 @@ Already has a page at concept/companies/microsoft.
 
 
 
+
+- [[ai-productivity-canaries-economist-2026|AI doesn't seem to have lifted productivity]]
 - [[mckinsey-campaigns-to-continuous-growth-ai-marketing-2026|from-campaigns-to-continuous-growth-ai-capabilities-shaping-marketing-june-2026.pdf]]
 - [[battery-ventures-2026-state-of-ai-report|AI’s next frontier: The $40 trillion knowledge-work economy]]
 - [[elad-gil-ai-10x-acceleration-2027|AI 10X acceleration in 2027 ]]

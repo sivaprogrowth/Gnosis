@@ -50,6 +50,8 @@ Major investor in Anthropic that discovered the jailbreak triggering government 
 
 
 
+
+- [[ai-productivity-canaries-economist-2026|AI doesn't seem to have lifted productivity]]
 - [[b2a-marketing-manifesto-profound|B2A marketing: A manifesto for CMOs (Profound, Dec 2026)]]
 - [[battery-ventures-2026-state-of-ai-report|AI’s next frontier: The $40 trillion knowledge-work economy]]
 - [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]

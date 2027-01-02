@@ -25,6 +25,8 @@ Reddit is the central subject of the source and is highly likely to be cited by 
 
 
 
+
+- [[am-ai-the-asshole-economist-2026|Am AI the Asshole?]]
 - [[mckinsey-campaigns-to-continuous-growth-ai-marketing-2026|from-campaigns-to-continuous-growth-ai-capabilities-shaping-marketing-june-2026.pdf]]
 - [[marketers-rethinking-advertising-ai-age|Marketers are rethinking advertising for the AI age]]
 - [[can-rudderless-substack-thrive-ai-era|Can a rudderless Substack thrive in the AI era?]]
